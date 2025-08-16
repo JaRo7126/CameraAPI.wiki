@@ -69,13 +69,13 @@ Sets current camera timeout to provided value. Setting it to -1 will make camera
 
 ## GetCameraMode()
 
-***CameraMode GetCameraMode()***
+***[CameraMode](https://github.com/JaRo7126/CameraAPI/wiki#cameramode) GetCameraMode()***
 
 Returns current camera mode. For details see [CameraMode](https://github.com/JaRo7126/CameraAPI/wiki#cameramode) enum.
 
 ## SetCameraMode()
 
-***void SetCameraMode(CameraMode mode)***
+***void SetCameraMode([CameraMode](https://github.com/JaRo7126/CameraAPI/wiki#cameramode) mode)***
 
 Sets camera mode to privided value. For details see [CameraMode](https://github.com/JaRo7126/CameraAPI/wiki#cameramode) enum.
 
