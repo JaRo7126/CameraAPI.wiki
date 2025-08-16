@@ -77,7 +77,7 @@ Returns current camera mode. For details see [CameraMode](https://github.com/JaR
 
 ***void SetCameraMode([CameraMode](https://github.com/JaRo7126/CameraAPI/wiki#cameramode) mode)***
 
-Sets camera mode to privided value. For details see [CameraMode](https://github.com/JaRo7126/CameraAPI/wiki#cameramode) enum.
+Sets camera mode to provided value. For details see [CameraMode](https://github.com/JaRo7126/CameraAPI/wiki#cameramode) enum.
 
 ## GetCameraWorldPosition()
 
