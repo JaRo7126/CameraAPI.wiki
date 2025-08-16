@@ -1,5 +1,5 @@
 You must call all functions with a colon, NOT A PERIOD. For example:
-```
+```lua
 CameraAPI.CameraFollowPosition(pos) -- Wrong
 
 CameraAPI:CameraFollowPosition(pos) -- Right
@@ -7,7 +7,7 @@ CameraAPI:CameraFollowPosition(pos) -- Right
 
 To access enums, you simply add `CameraAPI.` (or whatever you named a variable containing CameraAPI) at the start like this:
 
-```
+```lua
 CameraAPI.CameraMode.FREE -- enum name: CameraMode.FREE
 ``` 
 
@@ -25,7 +25,7 @@ Makes camera follow provided position for given amount of frames
 
 **force(optional):** determines if camera should follow provided position when it's already following position/entity provided by CameraFollow...() functions. Default value: true
 
-```
+```lua
 CameraAPI:CameraFollowPosition(Vector(320, 280)) -- will make camera snap to coordinates (320, 280) and stay there infinitely
 
 CameraAPI:CameraFollowPosition(Game():GetRoom():GetCenterPos(), 300) -- will make camera snap to the room center and stay there for 300 in-game frames(about 10 seconds)
@@ -45,7 +45,7 @@ Makes camera follow provided entity with provided offset for given amount of fra
 
 **force(optional):** determines if camera should follow provided entity when it's already following position/entity provided by CameraFollow...() functions. Default value: true
 
-```
+```lua
 CameraAPI:CameraFollowEntity(Isaac.GetPlayer()) -- will make camera follow player infinitely
 
 CameraAPI:CameraFollowEntity(Isaac.FindByType(EntityType.ENTITY_MONSTRO)[1], 150) -- will make camera follow first spawned Monstro in the room for 150 in-game frames(about 5 seconds)
@@ -123,7 +123,7 @@ Locks or unlocks the camera from altering it's position through CameraAPI.
 
 ## CameraMode
 
-```
+```lua
 CameraMode.ROOM_BORDER = 1
 CameraMode.FREE = 2
 ```
