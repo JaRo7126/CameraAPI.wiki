@@ -17,7 +17,7 @@ CameraAPI.CameraMode.FREE -- enum name: CameraMode.FREE
 
 ### CameraFollowPosition()
 
-`void CameraFollowPosition([Vector](https://wofsauge.github.io/IsaacDocs/rep/Vector.html) pos, int duration = -1, boolean force = true)`
+**void CameraFollowPosition([Vector](https://wofsauge.github.io/IsaacDocs/rep/Vector.html) pos, int duration = -1, boolean force = true)**
 
 Makes camera follow provided position for given amount of frames
 
@@ -35,7 +35,7 @@ CameraAPI:CameraFollowPosition(Game():GetRoom():GetCenterPos(), 300) -- will mak
 
 ### CameraFollowEntity()
 
-`void CameraFollowEntity([Entity](https://wofsauge.github.io/IsaacDocs/rep/Entity.html) entity, int duration = -1, [Vector](https://wofsauge.github.io/IsaacDocs/rep/Vector.html) offset = Vector(0, 0), boolean force = true)`
+**void CameraFollowEntity([Entity](https://wofsauge.github.io/IsaacDocs/rep/Entity.html) entity, int duration = -1, [Vector](https://wofsauge.github.io/IsaacDocs/rep/Vector.html) offset = Vector(0, 0), boolean force = true)**
 
 Makes camera follow provided entity with provided offset for given amount of frames
 
@@ -55,7 +55,7 @@ CameraAPI:CameraFollowEntity(Isaac.FindByType(EntityType.ENTITY_MONSTRO)[1], 150
 
 ### GetCameraTimeout()
 
-`int GetCameraTimeout()`
+**int GetCameraTimeout()**
 
 Returns amount of remaining frames for camera to follow specific position or entity. Return value being -1 means, that camera is following position/entity provided by CameraFollow...() functions infinitely. Value also will be -1 if [IsCameraLocked()](link) returns true
 
@@ -63,7 +63,7 @@ If return value is 0, camera will stop following position/entity provided by Cam
 
 ### SetCameraTimeout()
 
-`void SetCameraTimeout(int value)`
+**void SetCameraTimeout(int value)**
 
 **This function will do nothing if [IsCameraLocked()](link) returns true**
 
@@ -71,19 +71,19 @@ Sets current camera timeout to provided value. Setting it to -1 will make camera
 
 ### GetCameraMode()
 
-`CameraMode GetCameraMode()`
+**CameraMode GetCameraMode()**
 
 Returns current camera mode. For details see [CameraMode](link) enum.
 
 ### SetCameraMode()
 
-`void SetCameraMode(CameraMode mode)`
+**void SetCameraMode(CameraMode mode)**
 
 Sets camera mode to privided value. For details see [CameraMode](link) enum.
 
 ### GetCameraWorldPosition()
 
-`[Vector](https://wofsauge.github.io/IsaacDocs/rep/Vector.html) GetCameraWorldPosition()`
+**[Vector](https://wofsauge.github.io/IsaacDocs/rep/Vector.html) GetCameraWorldPosition()**
 
 **This is not the same as GetCameraFollowPoint().Position or GetCamera().Position!**
 
@@ -91,7 +91,7 @@ Returns screen center coordinates transformed to world coordinates. I've made th
 
 ### GetCameraFollowPoint()
 
-`table GetCameraFollowPoint()`
+**table GetCameraFollowPoint()**
 
 Returns table with 3 possible fields:
 
@@ -107,7 +107,7 @@ All of the fields will be nil, if IsCameraLocked() returns true for compatibilit
 
 ### IsCameraLocked()
 
-`boolean IsCameraLocked()`
+**boolean IsCameraLocked()**
 
 Returns true if camera is currently following it's game logic, false otherwise.
 
@@ -115,7 +115,7 @@ Returns true if camera is currently following it's game logic, false otherwise.
 
 ### SetCameraLocked()
 
-`void SetCameraLocked(boolean value)`
+**void SetCameraLocked(boolean value)**
 
 Locks or unlocks the camera from altering it's position through CameraAPI.
 
